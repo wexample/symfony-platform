@@ -1,6 +1,6 @@
 # symfony-platform
 
-Version: 7.0.0
+Version: 7.0.1
 
 The assembled base of a management application: what every app of the kind keeps, starting with its configuration
 
